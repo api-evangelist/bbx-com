@@ -1,0 +1,31 @@
+aid: bbx-com
+name: BBX
+description: 'BBX is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/bbx-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-25'
+modified: '2026-12-25'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://bbx.com/
+- type: Documentation
+  url: https://docs.bbx.com/bbx-dex-public-api/overview
+x-submission-notes: OWNER SUBMISSION. BBX DEX publishes a public, read-only market data API over HTTPS.
+  It returns JSON and needs no API key or login. It covers prices, trading volume, order books, open interest,
+  index prices and funding rates for BBX DEX spot and perpetual markets. The documentation index is at
+  https://docs.bbx.com/llms.txt. The trading API is separate, needs an API key and is documented at https://dex.bbx.com/api-docs.
+  Perpetual contracts use leverage and carry liquidation risk.
+x-submission-probe: 12-25 root 200, invented path 404; API docs 200, keyless market data
